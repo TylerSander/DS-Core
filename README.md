@@ -15,6 +15,8 @@ The hub mod for the **DS- mod family** for [Data Center](https://store.steampowe
 2. Download `DSCore_v*.dll` from [Releases](../../releases) and drop it into the game's `Mods` folder.
 3. If an older `DSCore.dll` is present, delete it first.
 
+Mods installed but nothing loads (usually right after a game update)? Install [DS-InteropFix](https://github.com/TylerSander/DS-InteropFix) into the game's `Plugins` folder; it repairs that automatically on every launch.
+
 ## Config
 
 `UserData\MelonPreferences.cfg`, section `[DSCore]`:
@@ -30,4 +32,4 @@ The hub mod for the **DS- mod family** for [Data Center](https://store.steampowe
 ---
 
 *Part of the DS- mod family by Tyler Sander:*
-[DS-Core](https://github.com/TylerSander/DS-Core) · [DS-Calculator](https://github.com/TylerSander/DS-Calculator) · [DS-QSFP](https://github.com/TylerSander/DS-QSFP) · [DS-Hotbar](https://github.com/TylerSander/DS-Hotbar) · [DS-AdminMode](https://github.com/TylerSander/DS-AdminMode)
+[DS-Core](https://github.com/TylerSander/DS-Core) · [DS-Calculator](https://github.com/TylerSander/DS-Calculator) · [DS-QSFP](https://github.com/TylerSander/DS-QSFP) · [DS-Hotbar](https://github.com/TylerSander/DS-Hotbar) · [DS-AdminMode](https://github.com/TylerSander/DS-AdminMode) · [DS-InteropFix](https://github.com/TylerSander/DS-InteropFix)
